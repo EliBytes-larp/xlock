@@ -1,6 +1,6 @@
 # xlock
 
-tiny X11 screen locker.
+A tiny X11 screen locker written in C.
 
 ## Build
 

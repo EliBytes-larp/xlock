@@ -10,7 +10,7 @@ static const char *inhibit_cmd = "pactl list sink-inputs short 2>/dev/null | gre
 static const char *col_bg     = "#1c1c1c"; /* Main screen background */
 static const char *col_box    = "#262626"; /* Prompt box background */
 static const char *col_border = "#5f87af"; /* Box border accent */
-static const char *col_input  = "#eeeeee"; /* Active password / input text */
+static const char *col_input  = "#d0d0d0"; /* Active password / input text */
 static const char *col_fail   = "#d75f5f"; /* Failed attempt indicator */
 static const char *col_text   = "#bcbcbc"; /* Primary status & label text */
 

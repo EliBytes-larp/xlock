@@ -7,7 +7,7 @@ CFLAGS = -O2 -Wall -Wextra $(INCS)
 
 all: xlock
 
-xlock: xlock.c config.h
+xlock: xlock.c locker.h
 	$(CC) $(CFLAGS) xlock.c -o xlock $(LIBS)
 
 install: all

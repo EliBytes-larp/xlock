@@ -19,4 +19,4 @@ xlock -d
 - `xlock`: lock now
 - `xlock -d`: daemon, auto-lock after `idle_timeout`
 
-Config: edit `config.h` and rebuild.
+Config: edit `locker.h` and rebuild.
